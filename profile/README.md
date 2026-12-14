@@ -14,7 +14,7 @@
 
 ## What is SpellTip?
 
-When building interfaces or games with **Claude Code, Cursor, Codex, or Antigravity**, engineers often know the *feeling* they want ("smoother iOS corners", "submenu closes diagonally", "jumping off ledges feels unforgiving", "numbers jitter when updating") but not the canonical engineering term.
+When building interfaces or games with **AI coding agents**, engineers often know the *feeling* they want ("smoother iOS corners", "submenu closes diagonally", "jumping off ledges feels unforgiving", "numbers jitter when updating") but not the canonical engineering term.
 
 **SpellTip ([spelltip.com](https://spelltip.com))** turns **38 high-leverage craft concepts** across 5 domains into:
 
@@ -23,7 +23,7 @@ When building interfaces or games with **Claude Code, Cursor, Codex, or Antigrav
 3. **Executable Agent Skills ([SpellTip/skills](https://github.com/SpellTip/skills))** — **39 standalone skills** with zero-dependency Node.js scripts that coding agents run directly instead of guessing math.
 4. **Chrome New Tab Extension** — Learn one interactive engineering spell on every new tab, local-first with zero latency.
 
-> **中文简介**：**SpellTip（[spelltip.com/zh](https://spelltip.com/zh)）** 是面向 AI 编程（Cursor / Claude Code / Codex）与前端、UI/UX、独立游戏开发者的**交互式工程与设计术语词典**。收录 **38 个高频专业术语**，每个词条均配备 `CAST: OFF / ON` 实时可交互沙盒、一键 Prompt 规范、浏览器新标签页扩展以及自带可执行生成/体检脚本的开源 [Agent Skills](https://github.com/SpellTip/skills)。
+> **中文简介**：**SpellTip（[spelltip.com/zh](https://spelltip.com/zh)）** 是面向 AI 编程工作流与前端、UI/UX、独立游戏开发者的**交互式工程与设计术语词典**。收录 **38 个高频专业术语**，每个词条均配备 `CAST: OFF / ON` 实时可交互沙盒、一键 Prompt 规范、浏览器新标签页扩展以及自带可执行生成/体检脚本的开源 [Agent Skills](https://github.com/SpellTip/skills)。
 
 ---
 

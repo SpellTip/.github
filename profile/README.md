@@ -16,22 +16,22 @@
 
 When building interfaces or games with **AI coding agents**, engineers often know the *feeling* they want ("smoother iOS corners", "submenu closes diagonally", "jumping off ledges feels unforgiving", "numbers jitter when updating") but not the canonical engineering term.
 
-**SpellTip ([spelltip.com](https://spelltip.com))** turns **55 high-leverage craft concepts** across 5 domains into:
+**SpellTip ([spelltip.com](https://spelltip.com))** turns **56 high-leverage craft concepts** across 5 domains into:
 
 1. **Interactive `CAST: OFF / ON` Sandboxes** — Feel the exact behavioral and optical difference in seconds (available in 10 languages).
 2. **Production Parameter Workshops & CLI Generators** — Real superellipse math, progressive blur masks, optical thin-film spectra, spring physics solvers, and platformer kinematics.
-3. **Executable Agent Skills ([SpellTip/skills](https://github.com/SpellTip/skills))** — **56 standalone skills** with zero-dependency Node.js scripts that coding agents run directly instead of guessing math.
+3. **Executable Agent Skills ([SpellTip/skills](https://github.com/SpellTip/skills))** — **57 standalone skills** with zero-dependency Node.js scripts that coding agents run directly instead of guessing math.
 4. **Chrome New Tab Extension** — Learn one interactive engineering spell on every new tab, local-first with zero latency.
 
-> **中文简介**：**SpellTip（[spelltip.com/zh](https://spelltip.com/zh)）** 是面向 AI 编程工作流与前端、UI/UX、独立游戏开发者的**交互式工程与设计术语词典**。收录 **55 个高频专业术语**，每个词条均配备 `CAST: OFF / ON` 实时可交互沙盒、一键 Prompt 规范、浏览器新标签页扩展以及自带可执行生成/体检脚本的开源 [Agent Skills](https://github.com/SpellTip/skills)。
+> **中文简介**：**SpellTip（[spelltip.com/zh](https://spelltip.com/zh)）** 是面向 AI 编程工作流与前端、UI/UX、独立游戏开发者的**交互式工程与设计术语词典**。收录 **56 个高频专业术语**，每个词条均配备 `CAST: OFF / ON` 实时可交互沙盒、一键 Prompt 规范、浏览器新标签页扩展以及自带可执行生成/体检脚本的开源 [Agent Skills](https://github.com/SpellTip/skills)。
 
 ---
 
-## Domains Covered (55 Live Interactive Spells)
+## Domains Covered (56 Live Interactive Spells)
 
 | Chapter | Domain | Live Skills | Signature Terms |
 | :--- | :--- | :---: | :--- |
-| **CH. I** | Visual Craft · 视觉工艺 | 18 | `Squircle`, `Concentric Border Radius`, `Optical Alignment`, `Tabular Numerals`, `Bayer Dithering`, `Progressive Blur`, `Thin-Film Interference` |
+| **CH. I** | Visual Craft · 视觉工艺 | 19 | `Squircle`, `Concentric Border Radius`, `Optical Alignment`, `Tabular Numerals`, `Bayer Dithering`, `Progressive Blur`, `Thin-Film Interference` |
 | **CH. II** | Interaction Craft · 交互工艺 | 12 | `Safe Triangle Submenu`, `Hysteresis`, `Rubber-Banding`, `Spring Physics`, `Magnetic Cursor`, `Undo over Confirm`, `Toast Stacking` |
 | **CH. III** | Game Feel · 游戏手感 | 17 | `Coyote Time`, `Hitstop`, `Impact Frame`, `Jump Buffering`, `Variable Jump Height`, `Corner Correction`, `Camera Dead Zone`, `Sprite Stacking` |
 | **CH. IV** | Architecture · 前端架构 | 2 | `Unidirectional Data Flow`, `URL as State` |
